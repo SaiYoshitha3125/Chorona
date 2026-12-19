@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Centered inside 66dp adaptive icon safe zone (scaled from 512x512 -> 108x108) -->
+    <!-- Coral-Orange Rounded C Arc -->
+    <path
+        android:pathData="M 69.2,39.0 A 21.5,21.5 0 1,0 69.2,69.0"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF7A3D"
+        android:strokeWidth="7.8"
+        android:strokeLineCap="round" />
+
+    <!-- Magenta Playhead Bar -->
+    <path
+        android:pathData="M 45.8,42.2 L 45.8,65.8"
+        android:fillColor="#00000000"
+        android:strokeColor="#F43F7E"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round" />
+
+    <!-- Warm Cream Rounded Play Triangle -->
+    <path
+        android:pathData="M 50.6,46.8 C 50.6,44.9 52.3,44.0 54.0,44.9 L 67.6,52.3 C 69.3,53.2 69.3,54.8 67.6,55.7 L 54.0,63.1 C 52.3,64.0 50.6,63.1 50.6,61.2 Z"
+        android:fillColor="#FAF3E8" />
+</vector>
